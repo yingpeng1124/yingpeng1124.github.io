@@ -31,6 +31,19 @@ Hongzhi Liu, **<mark>Yingpeng Du</mark>**, Zhonghai Wu. (**<mark>Hongzhi Liu is 
 
 
 ### - Conference papers
+
+- **Think When Needed: Model-Aware Reasoning Routing for LLM-based Ranking**,<br>
+Huizhong Guo, Tianjun Wei, Dongxia Wang, **<mark> Yingpeng Du</mark>**,  Ziyan Wang, Jie Zhang and Zhu Sun,
+*The 49th International ACM SIGIR Conference on Research and Development in Information Retrieval* (**SIGIR**, CCF A), 2026.
+
+- **Adaptive and Representative Multi-Interest Modeling for Recommendation with Large Language Model**,<br>
+Ziyan Wang, **<mark> Yingpeng Du (Corresponding author)</mark>**, Tianjun Wei, Haoyan Chua, Jieyi Bi, Jie Zhang and Zhu Sun, 
+*The 64th Annual Meeting of the Association for Computational Linguistics* (**ACL** Findings, CCF A), 2026.
+
+- **Mirroring Users: Towards Building Preference-aligned User Simulator with User Feedback in Recommendation**,<br>
+Tianjun Wei, Huizhong Guo, **<mark> Yingpeng Du (Corresponding author)</mark>**, Zhu Sun, Huang Chen, Dongxia Wang and Jie Zhang, 
+The 64th Annual Meeting of the Association for Computational Linguistics (ACL), 2026 (19+18% of acceptance, 12148 submissions)
+
 - **ONE-PASS: Single Forward Pass Decoding for Listwise Reranking**,<br>
 **<mark>Yingpeng Du</mark>**, Zhu Sun,  Tianjun Wei, Jie Zhang.<br>
 *The Web Conference* (**WWW**, CCF A), 2026.
