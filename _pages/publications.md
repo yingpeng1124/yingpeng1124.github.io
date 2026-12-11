@@ -12,6 +12,9 @@ author_profile: true
 
 ### - Journal papers
 
+- **GaCLLM: Large Language Model with Graph Convolution for Recommendation**,  
+**<mark>Yingpeng Du</mark>**, Ziyan Wang, Zhu Sun, Haoyan Chua, Yew-Soon Ong and Jie Zhang.
+*ACM Transactions on Information Systems (TOIS)* (**TOIS**, CCF A, IF: 4.797), 2026.
 
 - **Quasi-Metric Learning for Bilateral Person-Job Fit**,  
 **<mark>Yingpeng Du</mark>**, Hongzhi Liu, Hengshu Zhu, Yang Song, Zhi Zheng, Zhonghai Wu.   
@@ -31,6 +34,23 @@ Hongzhi Liu, **<mark>Yingpeng Du</mark>**, Zhonghai Wu. (**<mark>Hongzhi Liu is 
 
 
 ### - Conference papers
+
+- **ALoHA-Rec: Asymmetric-aware Low-rank Hierarchical Adaptation for Multi-Domain Recommendation**,  
+Haotian Wu, **<mark>Yingpeng Du</mark>**, PS Tan and Jie Zhang,  
+*The Forty-First AAAI Conference on Artificial Intelligence* (**AAAI**, CCF A), 2027.
+
+- **Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation**,  
+Hongren Wang, Tianjun Wei, **<mark>Yingpeng Du</mark>** and Jie Zhang,  
+*The Forty-First AAAI Conference on Artificial Intelligence* (**AAAI**, CCF A), 2027.
+
+- **From Retrieval to Recognition: Knowledge-Enhanced Foundation Models for Time Series Classification**,  
+Zhen Liu, Yucheng Wang, **<mark>Yingpeng Du</mark>**, Tianjun Wei, Qianli Ma, Min Wu, Jie Zhang and Zhu Sun,  
+*The Fortieth Annual Conference on Neural Information Processing Systems* (**NeurIPS**, CCF A), 2026.
+
+- **G2PRO: Gradient-guided Graph Prompt Optimization for LLM-based POI Recommendation**,  
+Nan Jiang, Haitao Yuan, Tianjun Wei, **<mark>Yingpeng Du</mark>**, Jianing Si, Minxiao Chen, Jie Zhang and Zhu Sun,  
+*The 32nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining* (**KDD**, CCF A), 2026.
+
 
 - **Think When Needed: Model-Aware Reasoning Routing for LLM-based Ranking**,<br>
 Huizhong Guo, Tianjun Wei, Dongxia Wang, **<mark> Yingpeng Du</mark>**,  Ziyan Wang, Jie Zhang and Zhu Sun,
