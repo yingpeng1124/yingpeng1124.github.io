@@ -40,7 +40,7 @@ Haotian Wu, **<mark>Yingpeng Du</mark>**, PS Tan and Jie Zhang,
 *The Forty-First AAAI Conference on Artificial Intelligence* (**AAAI**, CCF A), 2027.
 
 - **Fill in the Blanks: Efficient Cloze-Based User Profiling for Personalized Recommendation**,  
-Hongren Wang, Tianjun Wei, **<mark>Yingpeng Du</mark>** and Jie Zhang,  
+Hongren Wang, Tianjun Wei, **<mark>Yingpeng Du(Corresponding author)</mark>** and Jie Zhang,  
 *The Forty-First AAAI Conference on Artificial Intelligence* (**AAAI**, CCF A), 2027.
 
 - **From Retrieval to Recognition: Knowledge-Enhanced Foundation Models for Time Series Classification**,  
